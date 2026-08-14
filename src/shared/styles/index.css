@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+:root {
+  /* Background */
+  --app-background: #f5f7f6;
+  --app-surface: rgba(255, 255, 255, 0.75);
+  --app-surface-elevated: #ffffff;
+
+  /* Borders */
+  --app-border: rgba(0, 0, 0, 0.08);
+
+  /* Typography */
+  --app-text-primary: #10231b;
+  --app-text-secondary: #52635a;
+  --app-text-muted: #87958e;
+
+  /* Semantic */
+  --app-success: #10b981;
+  --app-danger: #ef4444;
+  --app-warning: #f59e0b;
+}
+
+.dark {
+  --app-background: #07110d;
+  --app-surface: rgba(255, 255, 255, 0.045);
+  --app-surface-elevated: #0d1a15;
+
+  --app-border: rgba(255, 255, 255, 0.10);
+
+  --app-text-primary: #f0fdf4;
+  --app-text-secondary: #a7b8ae;
+  --app-text-muted: #718179;
+
+  --app-success: #34d399;
+  --app-danger: #f87171;
+  --app-warning: #fbbf24;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--color-background);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--app-background);
+  color: var(--app-text-primary);
+}

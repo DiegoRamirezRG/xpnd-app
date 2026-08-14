@@ -1,0 +1,18 @@
+@theme {
+  --color-brand-400: #34d399;
+  --color-brand-500: #10b981;
+
+  --color-background: #07110d;
+  --color-surface: rgba(255, 255, 255, 0.045);
+  --color-surface-elevated: #0d1a15;
+
+  --color-border: rgba(255, 255, 255, 0.1);
+
+  --color-text-primary: #f0fdf4;
+  --color-text-secondary: #a7b8ae;
+  --color-text-muted: #718179;
+
+  --color-success: #34d399;
+  --color-danger: #f87171;
+  --color-warning: #fbbf24;
+}
